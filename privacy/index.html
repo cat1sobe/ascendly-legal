@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>プライバシーポリシー | Ascendly</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: #1a1a1a;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+    word-wrap: break-word;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+  }
+  nav.breadcrumb {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 16px;
+  }
+  nav.breadcrumb a {
+    color: #0070c9;
+    text-decoration: none;
+  }
+  nav.breadcrumb a:hover { text-decoration: underline; }
+  h1 {
+    font-size: 24px;
+    margin: 8px 0 8px;
+    border-bottom: 2px solid #1a1a1a;
+    padding-bottom: 8px;
+  }
+  h2 {
+    font-size: 20px;
+    margin: 40px 0 12px;
+    padding-left: 12px;
+    border-left: 4px solid #0070c9;
+  }
+  h3 {
+    font-size: 17px;
+    margin: 24px 0 8px;
+  }
+  p { margin: 8px 0; }
+  ul, ol { padding-left: 1.5em; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: #0070c9; }
+  hr {
+    border: none;
+    border-top: 1px solid #e1e1e1;
+    margin: 32px 0;
+  }
+  .meta {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+  .meta p { margin: 2px 0; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e1e1;
+    color: #666;
+    font-size: 14px;
+  }
+  footer p { margin: 4px 0; }
+  footer a { color: #0070c9; }
+  @media (max-width: 480px) {
+    main { padding: 20px 16px 48px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav class="breadcrumb"><a href="../">トップ</a> &gt; プライバシーポリシー</nav>
+
+  <h1>プライバシーポリシー</h1>
+  <div class="meta">
+    <p>最終更新日: 2026-05-17</p>
+    <p>施行日: 2026-05-22</p>
+  </div>
+
+  <p>河島 眞弥（以下「開発者」といいます）は、開発者が提供するアプリケーション「Ascendly」（以下「本アプリ」といいます）におけるユーザーの情報の取扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」といいます）を定めます。</p>
+
+  <hr>
+
+  <h2>第1条（基本方針）</h2>
+  <p>開発者は、ユーザーのプライバシーを尊重し、個人情報の保護に関する法律（以下「個人情報保護法」といいます）その他関係法令を遵守し、本アプリにおいて取り扱う情報を適切に管理します。</p>
+
+  <h2>第2条（取得する情報）</h2>
+  <p>開発者は、本アプリの提供にあたり、以下の情報を取得します。本アプリは、現時点で氏名・メールアドレス等の特定の個人を直接識別する情報を取得しておらず、以下に列挙する情報は原則として個人情報保護法上の「個人関連情報」に該当します。</p>
+
+  <h3>(1) 認証・識別に関する情報</h3>
+  <ul>
+    <li>匿名ユーザーID（UUID形式の自動生成識別子）</li>
+    <li>認証トークン（端末内にのみ保存）</li>
+    <li>ユーザーが任意で設定するニックネーム</li>
+  </ul>
+
+  <h3>(2) 利用履歴に関する情報</h3>
+  <ul>
+    <li>音声コンテンツの再生履歴（コンテンツID、再生時間、再生日時）</li>
+    <li>ログイン日付（日次1レコード）</li>
+  </ul>
+
+  <h3>(3) アプリ利用状況に関する情報（Firebase Analyticsを通じて取得）</h3>
+  <ul>
+    <li>アプリの起動・画面遷移・操作イベント</li>
+    <li>認証関連イベント（登録・ログイン・ログアウト）</li>
+    <li>コンテンツ操作イベント（再生開始・一時停止・完了・中断）</li>
+    <li>機能利用イベント</li>
+    <li>端末識別子（Firebase Instance ID）</li>
+    <li>端末情報（OS種別・バージョン、端末モデル、言語設定、地域設定、アプリバージョン）</li>
+    <li>IPアドレス（地域特定後速やかに破棄されます）</li>
+  </ul>
+
+  <h3>(4) 端末の権限を通じて取得する情報</h3>
+  <ul>
+    <li>通知許可状態（瞑想リマインダー通知の配信のため）</li>
+  </ul>
+
+  <h3>(5) 開発者が取得しない情報</h3>
+  <p>開発者は、現時点で以下の情報を取得しません：</p>
+  <ul>
+    <li>氏名・本名</li>
+    <li>メールアドレス、電話番号</li>
+    <li>位置情報（GPS）</li>
+    <li>連絡先・カメラ・マイク・写真ライブラリへのアクセス</li>
+    <li>決済情報・クレジットカード情報</li>
+    <li>健康情報・生体情報</li>
+  </ul>
+
+  <h2>第3条（利用目的）</h2>
+  <p>開発者は、取得した情報を以下の目的のために利用します。</p>
+  <ol>
+    <li>本アプリの提供および機能の維持・改善</li>
+    <li>ユーザー認証およびセッション管理</li>
+    <li>コンテンツの推薦および視聴履歴の管理</li>
+    <li>継続利用支援機能（連続ログイン日数の算出等）</li>
+    <li>プッシュ通知の配信</li>
+    <li>利用状況の分析および本アプリの品質向上</li>
+    <li>不正利用の検知および防止</li>
+    <li>法令に基づく対応</li>
+    <li>お問い合わせへの対応</li>
+  </ol>
+
+  <h2>第4条（第三者提供および外部サービスの利用）</h2>
+  <p>開発者は、以下の外部サービスを利用しており、これらのサービスにユーザーの情報が送信されます。</p>
+
+  <h3>(1) Supabase（提供元: Supabase Inc.）</h3>
+  <ul>
+    <li>用途: 認証基盤、データベース、ストレージ</li>
+    <li>送信されるデータ: 匿名ユーザーID、ニックネーム、再生履歴、ログイン日付</li>
+    <li>データ保管地域: 米国その他Supabaseが指定するリージョン</li>
+    <li>プライバシーポリシー: <a href="https://supabase.com/privacy" rel="noopener noreferrer">https://supabase.com/privacy</a></li>
+  </ul>
+
+  <h3>(2) Firebase / Firebase Analytics（提供元: Google LLC）</h3>
+  <ul>
+    <li>用途: アプリ利用状況の分析</li>
+    <li>送信されるデータ: 第2条(3)記載のイベント・端末情報</li>
+    <li>データ保管地域: 米国</li>
+    <li>プライバシーポリシー: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
+    <li>Googleのプライバシーポリシー: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+  </ul>
+
+  <h3>(3) 外国にある第三者への個人情報の提供について</h3>
+  <p>上記サービスはいずれも米国を含む外国でデータを処理します。米国は個人情報保護法第28条に基づく「個人情報の保護に関する制度」が日本と異なります。ユーザーは本アプリの利用を開始することで、これらの外国への情報移転に同意したものとみなされます。</p>
+  <p>各国の個人情報保護制度に関する情報は、個人情報保護委員会のウェブサイト（<a href="https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku" rel="noopener noreferrer">https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku</a>）にて確認できます。</p>
+
+  <h3>(4) その他の第三者提供</h3>
+  <p>開発者は、上記以外に、法令に基づく場合またはユーザーの同意がある場合を除き、ユーザーの情報を第三者に提供しません。</p>
+
+  <h2>第5条（情報の保存期間）</h2>
+  <p>開発者は、利用目的の達成に必要な期間に限り情報を保持し、不要となった情報は速やかに削除または匿名化します。ただし、法令により保存が義務付けられている場合はこの限りではありません。</p>
+  <p>ユーザーがアプリをアンインストールした場合でも、サーバー上のデータは原則として保持されますが、第7条に定める削除請求により削除することができます。</p>
+
+  <h2>第6条（情報の安全管理）</h2>
+  <p>開発者は、取得した情報の漏えい、滅失または毀損を防止するため、以下の措置を講じます。</p>
+  <ul>
+    <li>通信経路の暗号化（TLS）</li>
+    <li>認証トークンの端末内安全領域（Keychain / EncryptedSharedPreferences）での保管</li>
+    <li>Supabaseの行レベルセキュリティ（Row Level Security）による他ユーザーデータへのアクセス制御</li>
+    <li>アクセス権限の最小化</li>
+  </ul>
+
+  <h2>第7条（ユーザーの権利および請求）</h2>
+  <p>ユーザーは、第10条の問い合わせ窓口を通じて、自己に関する情報について以下の請求を行うことができます。開発者は、個人情報保護法その他関係法令に基づき必要な範囲で対応します。</p>
+  <ol>
+    <li>取得している情報の開示請求</li>
+    <li>情報の訂正・追加・削除請求</li>
+    <li>利用停止請求</li>
+    <li>アカウントおよび関連データの削除請求</li>
+  </ol>
+  <p>請求にあたっては、本人確認のためご本人であることを確認できる情報の提供をお願いする場合があります。</p>
+
+  <h2>第8条（年齢制限）</h2>
+  <p>本アプリは13歳以上の方を対象としています。13歳未満の方は本アプリを利用することはできません。13歳未満の方が利用していることが判明した場合、開発者は当該ユーザーのアカウントおよび関連データを削除することがあります。</p>
+
+  <h2>第9条（本ポリシーの変更）</h2>
+  <p>開発者は、法令の変更または本アプリの機能追加・変更等に伴い、本ポリシーを変更することがあります。重要な変更を行う場合は、本アプリ内またはその他適切な方法によりユーザーに通知します。変更後の本ポリシーは、本アプリ内に掲示した時点から効力を生じるものとします。</p>
+
+  <h2>第10条（開発者情報および問い合わせ窓口）</h2>
+  <ul>
+    <li>事業者名: 河島 眞弥（個人開発者）</li>
+    <li>住所: 請求があった場合に遅滞なく開示します</li>
+    <li>お問い合わせ窓口: <a href="mailto:ascendly4@gmail.com">ascendly4@gmail.com</a></li>
+  </ul>
+  <p>本ポリシーに関するご質問、第7条に基づく各種請求、その他個人情報の取扱いに関するお問い合わせは、上記窓口までご連絡ください。</p>
+
+  <hr>
+  <p>以上</p>
+
+  <footer>
+    <p>最終更新日: 2026-05-17 / 施行日: 2026-05-22</p>
+    <p>関連ドキュメント: <a href="../terms/">利用規約</a> / <a href="../">トップ</a></p>
+  </footer>
+</main>
+</body>
+</html>
